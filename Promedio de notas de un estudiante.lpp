@@ -1,0 +1,23 @@
+Caracter nombre
+Real nota1, nota2, nota3, promedio
+
+Inicio
+
+     Escriba "Ingrese el nombre completo del estudiante: "
+     Lea nombre
+     
+     Escriba "Ingrese la nota1: "
+     Lea nota1
+     llamar nueva_linea
+     Escriba "Ingrese la nota2: "
+     Lea nota2
+     Escriba "Ingrese la nota3: "
+     Lea nota3
+
+ promedio <- (nota1 + nota2 + nota3)/3
+
+     Escriba "Nombre del estudiante: ", nombre
+     llamar nueva_linea
+     Escriba "Promedio final: ", promedio
+
+Fin

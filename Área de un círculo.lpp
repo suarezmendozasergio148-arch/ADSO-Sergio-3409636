@@ -1,0 +1,15 @@
+Real radio, area
+Real pi
+
+Inicio
+
+ pi <- 3.1416
+
+ Escriba "Ingrese el radio del circulo: "
+ Lea radio
+
+ area <- pi * radio * radio
+
+ Escriba "El area del circulo es: ", area
+
+Fin

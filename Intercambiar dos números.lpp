@@ -1,0 +1,19 @@
+Entero a, b, auxiliar
+
+Inicio
+
+ Escriba "Ingrese el primer numero: "
+ Lea a
+
+ Escriba "Ingrese el segundo numero: "
+ Lea b
+
+ auxiliar <- a
+ a <- b
+ b <- auxiliar
+
+ Escriba "El valor de a ahora es: ", a
+ llamar nueva_linea
+ Escriba "El valor de b ahora es: ", b
+
+Fin
